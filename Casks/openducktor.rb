@@ -1,9 +1,9 @@
 cask "openducktor" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.0"
-  sha256 arm:   "ae035955c4ffa171a44bfb4653ec2f553168b6cbe96330d472125a8335f83643",
-         intel: "48b9b9645893f7efa35bf7f75058f7866835914d40edeebdcceab593ae72df2b"
+  version "1.4.0"
+  sha256 arm:   "a7157fa0300b9fb54c8c6138b623ed57503097744e5d7e6523cfb27a34f9f720",
+         intel: "06ef188aac90a93167e772cb7fd67f9443877c874fd33036f50c955b87c4ffc6"
 
   url "https://github.com/Maxsky5/openducktor/releases/download/v#{version}/OpenDucktor-#{version}-mac-#{arch}.dmg"
   name "OpenDucktor"
